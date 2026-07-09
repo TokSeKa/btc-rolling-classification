@@ -1,0 +1,7 @@
+venv
+*.csv
+*.json
+*.pth
+*.txt
+*.pkl
+*.png

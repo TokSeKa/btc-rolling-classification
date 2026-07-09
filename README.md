@@ -1,2 +1,6 @@
 # btc-rolling-classification
-The project addresses the limitations of static predictive models in the highly volatile cryptocurrency market by implementing an adaptive, rolling-window retraining framework.
+This repository contains the source code and experimental framework for an undergraduate thesis (Skripsi) by Tok Se Ka. The project addresses the limitations of static predictive models in the highly volatile cryptocurrency market by implementing an adaptive, rolling-window retraining framework.
+
+Rather than training a model once, this system sequentially generates entirely new models at periodic intervals to capture concept drift. It systematically evaluates and compares three distinct architectures (LSTM, GRU, and XGBoost) in classifying the daily directional movement of Bitcoin prices. Furthermore, the framework isolates and assesses the predictive contribution of external features—specifically, raw news sentiment metadata and global macroeconomic indicators (Gold, DXY, VIX)—against a univariate price-only baseline.
+
+Beyond standard classification metrics, the final models undergo empirical validation through historical paper trading simulations to evaluate their practical financial viability (ROI and Maximum Drawdown) for retail investors.
