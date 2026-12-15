@@ -4,3 +4,4 @@ venv
 *.txt
 *.pkl
 *.png
+project/fetch_data/sentimen/coindesk_train.csv
